@@ -30,7 +30,6 @@ def main() -> None:
     with open(path, "wb") as f:
         f.write(data)
     os.chmod(path, 0o644)
-    os.chmod(out_dir, 0o755)
     print(WORD)
 
 
